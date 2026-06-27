@@ -1,0 +1,17 @@
+[
+  {
+    "Name": "Machanic Keyboard",
+    "TotalStockValueByProduct": 1026,
+    "NeedsReplenishment": false
+  },
+  {
+    "Name": "24 inches Monitor",
+    "TotalStockValueByProduct": 1050,
+    "NeedsReplenishment": false
+  },
+  {
+    "Name": "Optic Mouse",
+    "TotalStockValueByProduct": 0,
+    "NeedsReplenishment": true
+  }
+]

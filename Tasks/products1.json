@@ -1,0 +1,23 @@
+[
+    {
+    "Id": 1,
+    "Name": "Machanic Keyboard",
+    "Price": 85.50,
+    "Stock": 12,
+    "Category": "Peripherals"
+    },
+    {
+    "Id": 2,
+    "Name": "24 inches Monitor",
+    "Price": 210.00,
+    "Stock": 5,
+    "Category": "Screens"
+    },
+    {
+    "Id": 3,
+    "Name": "Optic Mouse",
+    "Price": 25.00,
+    "Stock": 0,
+    "Category": "Peripherals"
+    }
+]
